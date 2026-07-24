@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio</title>
+    <!-- Linking external CSS stylesheet -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ================= NAVBAR SECTION ================= -->
+    <header>
+        <div class="navbar">
+            <h2 class="logo">My<span>Portfolio</span></h2>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#clients">Clients</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- ================= HOME / HERO SECTION ================= -->
+    <section id="home" class="home">
+        <div class="home-container">
+            <div class="home-text">
+                <h1>Hi, I'm <span>Web Developer</span></h1>
+                <p>Welcome to my portfolio website! I specialize in designing and building functional, user-friendly websites.</p>
+                <a href="#contact" class="btn">Contact Me</a>
+            </div>
+            <!-- Hero / Banner Image: Replace 'banner.jpg' with your image file path -->
+            <div class="home-image">
+                <img src="images/Sahariar kabir toha-Digital Marketing Specialist.jpg" alt="Profile Banner Image">
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= ABOUT SECTION ================= -->
+    <section id="about" class="about">
+        <h2>About <span>Me</span></h2>
+        <div class="about-container">
+            <!-- About Image: Replace with your personal image -->
+            <div class="about-image">
+                <img src="images/Sahariar kabir toha-Digital Marketing Specialist.jpg" alt="About Me Image">
+            </div>
+            <div class="about-text">
+                <p>I am a passionate Web Developer skilled in HTML, CSS, JavaScript, and responsive layout design. I focus on writing clean, organized code and creating seamless web experiences.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= SERVICES SECTION ================= -->
+    <section id="services" class="services">
+        <h2>My <span>Services</span></h2>
+        <div class="service-box-container">
+            
+            <!-- Service Card 1 -->
+            <div class="service-card">
+                <!-- Replace 'service1.jpg' with your image -->
+                <img src="images/LOGO.png" alt="Web Design Icon">
+                <h3>Web Design</h3>
+                <p>Creating clean, modern, and engaging user interface layouts.</p>
+            </div>
+
+            <!-- Service Card 2 -->
+            <div class="service-card">
+                <!-- Replace 'service2.jpg' with your image -->
+                <img src="images/Sahariar kabir toha-Digital Marketing Specialist.jpg" alt="Web Development Icon">
+                <h3>Web Development</h3>
+                <p>Building responsive websites using standard HTML, CSS, and JS.</p>
+            </div>
+
+            <!-- Service Card 3 -->
+            <div class="service-card">
+                <!-- Replace 'service3.jpg' with your image -->
+                <img src="images/Sahariar kabir toha-Digital Marketing Specialist.jpg" alt="Responsive Layout Icon">
+                <h3>Responsive Layout</h3>
+                <p>Ensuring your website renders perfectly on mobile and desktop screens.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= CLIENTS SECTION ================= -->
+    <section id="clients" class="clients">
+        <h2>My <span>Clients</span></h2>
+        <div class="client-container">
+            
+            <!-- Client Card 1 -->
+            <div class="client-card">
+                <!-- Replace 'client1.jpg' with client logo/image -->
+                <img src="images/Sahariar kabir toha-Digital Marketing Specialist.jpg" alt="Client 1 Logo">
+                <h3>ABC Company</h3>
+                <p>"Great experience working together. Very dedicated developer!"</p>
+            </div>
+
+            <!-- Client Card 2 -->
+            <div class="client-card">
+                <!-- Replace 'client2.jpg' with client logo/image -->
+                <img src="images/Sahariar kabir toha-Digital Marketing Specialist.jpg" alt="Client 2 Logo">
+                <h3>XYZ Tech</h3>
+                <p>"Delivered clean HTML/CSS code on time. Highly recommended!"</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= CONTACT SECTION ================= -->
+    <section id="contact" class="contact">
+        <h2>Contact <span>Me</span></h2>
+        <!-- Basic HTML Form Structure -->
+        <form class="contact-form" onsubmit="event.preventDefault();">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </section>
+
+    <!-- ================= FOOTER SECTION ================= -->
+    <footer>
+        <p>&copy; 2026 My Portfolio. All Rights Reserved.</p>
+        <!-- Dynamic Date and Time Container -->
+        <p id="date-time"></p>
+    </footer>
+
+    <!-- Linking external JavaScript file -->
+   <script src="js/bootstrap.bundle.min.js"></script>
+   <script src="js/script.js"></script>
+</body>
+</html>
